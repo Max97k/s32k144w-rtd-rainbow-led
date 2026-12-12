@@ -44,3 +44,9 @@ html_report_Pins.html
 
 __pycache__/
 *.pyc
+
+# Compliance exclusions
+Project_Settings/Startup_Code/
+Project_Settings/Linker_Files/
+board/Port_Ci_Port_Ip_Cfg.c
+board/Port_Ci_Port_Ip_Cfg.h
