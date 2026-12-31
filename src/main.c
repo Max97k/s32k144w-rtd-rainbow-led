@@ -2,7 +2,6 @@
 *   Copyright (c) 2026, Max97k
 *   All rights reserved.
 *
-*   SPDX-License-Identifier: BSD-3-Clause
 *
 *   S32K144W Dual-Engine Ultra-High Resolution 16-Bit Lighting System
 *   Modes:
